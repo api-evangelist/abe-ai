@@ -82,7 +82,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Abe Ai Domain Security](https://apis.io/security/abe-ai/abe-ai-domain-security/)
+- [Abe AI Domain Security](https://apis.io/security/abe-ai/abe-ai-domain-security/)
 
 ## Where to find this API
 
